@@ -1,136 +1,176 @@
 <div align="center">
 
-# Hi 👋, I'm Thushan Theekshana
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,5,12,20&height=230&section=header&text=Thushan%20Rathnayaka&fontSize=52&fontAlignY=38&desc=Sri%20Lanka%20%F0%9F%87%B1%F0%9F%87%B0%20%E2%9E%9C%20Japan%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20Java%20Backend%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=17&animation=fadeIn" alt="Thushan Rathnayaka banner" />
 
-### 🇯🇵 Software Engineering Student | Java Backend & Full-Stack Development
-
-**Turning ideas into working software — one project at a time.**
-
-<img src="https://skillicons.dev/icons?i=java,spring,react,ts,mysql,postgres,docker&theme=dark" alt="Java, Spring, React, TypeScript, MySQL, PostgreSQL and Docker" />
-
-<br/><br/>
-
-<a href="https://thushanrathnayaka.netlify.app">
-  <img src="https://img.shields.io/badge/Explore_My_Portfolio-00C8F8?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Explore my portfolio" />
+<a href="https://github.com/tt25304025-dev">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=Java+Backend+Developer+%E2%98%95;Spring+Boot+%2B+React+Full-Stack+Builder;Building+TRON+AI+in+Japan+%F0%9F%A4%96;JLPT+N2+%7C+Tokyo+Technical+College;Learning+%E2%80%A2+Building+%E2%80%A2+Improving+%E2%80%A2+Every+Day" alt="Typing animation" />
 </a>
-<a href="mailto:thushantheekshana12345@gmail.com">
-  <img src="https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me by email" />
-</a>
+
+<br/>
+
+<a href="https://thushanrathnayaka.com"><img src="https://img.shields.io/badge/Portfolio-thushanrathnayaka.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://tronai.tech"><img src="https://img.shields.io/badge/TRON_AI-tronai.tech-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" alt="TRON AI" /></a>
+<a href="https://www.linkedin.com/in/thushan-rathnayaka-b82714263/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/tt25304025-dev?tab=followers"><img src="https://img.shields.io/github/followers/tt25304025-dev?label=Followers&style=for-the-badge&color=EC4899&logo=github" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=tt25304025-dev&label=Profile%20views&color=22C55E&style=for-the-badge" alt="Profile views" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I'm a software engineering student at **Tokyo Technical College in Japan**, focused on building useful applications and improving my skills as a developer.
+<img align="right" width="360" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated coding" />
 
-- ☕ **Primary focus:** Java backend development, Spring Boot and REST APIs
-- 💻 **Full-stack work:** React, JavaScript/TypeScript and database-backed applications
-- 🗃️ **Databases:** PostgreSQL, MySQL and Oracle
-- 🎨 **Also interested in:** UI/UX design and clean, accessible interfaces
-- 🤝 **Open to:** Collaborating on practical software projects
-- 🎯 **Career goal:** Become a professional Software Engineer in Japan
+I'm **Thushan Rathnayaka**, a Sri Lankan software engineering student at **Tokyo Technical College** in Japan 🇯🇵
+
+I love turning ideas into working software — clean backend APIs, real databases, and interfaces people actually enjoy using.
+
+- ☕ **Primary focus:** Java backend development, Spring Boot & REST APIs
+- 💻 **Full-stack:** React, TypeScript/JavaScript & database-backed apps
+- 🤖 **Building:** [TRON AI](https://tronai.tech) — a free AI Japanese interview simulator
+- 🗃️ **Databases:** PostgreSQL, MySQL, Oracle & Supabase
+- 🎨 **Also into:** UI/UX design, clean & accessible interfaces
+- 🗾 **Japanese:** JLPT **N2** — studying and building in Tokyo
+- 🤝 **Open to:** collaborating on practical software projects
+- 🎯 **Goal:** become a professional Software Engineer in Japan
+
+<br clear="right"/>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/⚡_Quickdraw-Earned-F59E0B?style=for-the-badge" alt="Quickdraw" />
+<img src="https://img.shields.io/badge/🤪_YOLO-Earned-EC4899?style=for-the-badge" alt="YOLO" />
+<img src="https://img.shields.io/badge/👥_Pair_Extraordinaire-Earned-8B5CF6?style=for-the-badge" alt="Pair Extraordinaire" />
+<img src="https://img.shields.io/badge/🦈_Pull_Shark-x2-0EA5E9?style=for-the-badge" alt="Pull Shark x2" />
+<img src="https://img.shields.io/badge/⭐_GitHub_Pro-Member-22C55E?style=for-the-badge" alt="GitHub Pro" />
+
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🎨 Frontend
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Bootstrap" />
+**Languages & Frontend**
 
-### ⚙️ Backend
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css,react,tailwind,bootstrap&theme=dark" alt="Languages and frontend" />
 
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs&theme=dark" alt="Java, Spring, Node.js" />
+**Backend & Databases**
 
-**Also:** REST APIs · Spring Security · Servlet/JSP
+<img src="https://skillicons.dev/icons?i=spring,nodejs,postgres,mysql,supabase&theme=dark" alt="Backend and databases" />
 
-### 🗄️ Databases
+**Tools & DevOps**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL and PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,linux,postman,figma&theme=dark" alt="Tools" />
 
-**Also:** Oracle Database
+<br/>
 
-### 🔧 Development & DevOps Tools
+`REST APIs` · `Spring Security` · `JWT` · `Servlet/JSP` · `JDBC` · `Maven` · `Tomcat` · `Oracle` · `C#` · `WinForms`
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma,docker,linux,postman&theme=dark" alt="Git, GitHub, VS Code, IntelliJ IDEA, Figma, Docker, Linux and Postman" />
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌸 [Sakura Style — Full-Stack E-Commerce Platform](https://github.com/tt25304025-dev/-Sakura-Style-Fashion-E-Commerce-Platform)
+<div align="center">
 
-An e-commerce application with customer features and an administration dashboard. Checkout uses **simulated payments**, not real payment processing.
+<a href="https://github.com/tt25304025-dev/oop-zero-to-hero">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tt25304025-dev&repo=oop-zero-to-hero&theme=tokyonight&hide_border=true" alt="OOP Zero to Hero" />
+</a>
+<a href="https://github.com/tt25304025-dev/-Sakura-Style-Fashion-E-Commerce-Platform">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tt25304025-dev&repo=-Sakura-Style-Fashion-E-Commerce-Platform&theme=tokyonight&hide_border=true" alt="Sakura Style" />
+</a>
+<a href="https://github.com/tt25304025-dev/-student-management-system">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tt25304025-dev&repo=-student-management-system&theme=tokyonight&hide_border=true" alt="Student Management System" />
+</a>
+<a href="https://github.com/tt25304025-dev/japan-travel-site">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tt25304025-dev&repo=japan-travel-site&theme=tokyonight&hide_border=true" alt="Japan Travel Site" />
+</a>
 
-**Tech:** Java 21 · Spring Boot · Spring Security / JWT · React 19 · PostgreSQL
+</div>
 
-**Features:** Authentication, product catalog, shopping cart, order management and admin CRUD.
+### 🤖 [TRON AI](https://tronai.tech) — Japanese AI Interview Simulator
+A free AI app to practise Japanese job interviews: AI chat, AI voice practice, interview training and resume building.
+**Tech:** AI/LLM integration · Web app · Voice
+
+### 🌸 [Sakura Style](https://github.com/tt25304025-dev/-Sakura-Style-Fashion-E-Commerce-Platform) — Full-Stack E-Commerce
+Customer shopping features + admin dashboard. Checkout uses simulated payments.
+**Tech:** Java 21 · Spring Boot · Spring Security/JWT · React 19 · PostgreSQL
 
 ### 🎓 [College Student Management System](https://github.com/tt25304025-dev/-student-management-system)
-
-A college management web application built around a traditional layered MVC architecture.
-
-**Tech:** Java 17 · Jakarta Servlet/JSP · Oracle Database · Tomcat 10 · Maven
-
-**Features:** Role-based access, student and teacher records, courses, attendance and exam grades.
+Layered MVC web app for students, teachers, courses, attendance and exam grades.
+**Tech:** Java 17 · Jakarta Servlet/JSP · Oracle · Tomcat 10 · Maven
 
 ### 🗾 [Japan Travel Site](https://github.com/tt25304025-dev/japan-travel-site)
-
-A travel agency website with a dynamic frontend, an admin interface and an optional Spring Boot backend mode.
-
+Travel agency website with dynamic frontend, admin interface and optional Spring Boot backend.
 **Tech:** HTML · CSS · JavaScript · Spring Boot · MySQL
 
-**Features:** Destinations, packages, booking flow and content management.
+### 📚 [OOP Zero to Hero](https://github.com/tt25304025-dev/oop-zero-to-hero)
+Simple object-oriented programming notes, one concept at a time — my learning series.
+**Tech:** Java · OOP · Markdown
+
+<div align="center">
+<a href="https://github.com/tt25304025-dev?tab=repositories"><img src="https://img.shields.io/badge/📂_Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
+</div>
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-**[📂 Explore All My GitHub Repositories](https://github.com/tt25304025-dev?tab=repositories)**
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=tt25304025-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tt25304025-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=tt25304025-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=tt25304025-dev&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=tt25304025-dev&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="GitHub trophies" />
 
 </div>
 
 ---
 
-## 🌐 Explore My Portfolio
-
-Find my projects, skills, background and development work in one place.
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<a href="https://thushanrathnayaka.netlify.app">
-  <img src="https://img.shields.io/badge/VIEW_LIVE_PORTFOLIO-00C8F8?style=for-the-badge&logo=googlechrome&logoColor=black" alt="View live portfolio" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tt25304025-dev/tt25304025-dev/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tt25304025-dev/tt25304025-dev/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake eating my contribution graph" src="https://raw.githubusercontent.com/tt25304025-dev/tt25304025-dev/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
 ---
 
-## 📈 GitHub Activity
-
-My public repositories, recent activity and contribution graph are available directly on my GitHub profile. I prefer GitHub's built-in activity display over fragile third-party statistics images.
+## 🌐 Connect With Me
 
 <div align="center">
 
-[View my repositories](https://github.com/tt25304025-dev?tab=repositories) · [View my contributions](https://github.com/tt25304025-dev?tab=overview)
-
-</div>
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/tt25304025-dev">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-</a>
-<a href="mailto:thushantheekshana12345@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" />
-</a>
+<a href="https://thushanrathnayaka.com"><img src="https://img.shields.io/badge/Website-Visit_My_Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://tronai.tech"><img src="https://img.shields.io/badge/TRON_AI-Try_It_Free-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" alt="TRON AI" /></a>
+<a href="https://www.linkedin.com/in/thushan-rathnayaka-b82714263/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br/><br/>
 
-**Learning • Building • Improving • Becoming Better Every Day 🚀**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,5,12,20&height=130&section=footer&text=Learning%20%E2%80%A2%20Building%20%E2%80%A2%20Improving%20%E2%80%A2%20Becoming%20Better%20Every%20Day%20%F0%9F%9A%80&fontSize=22&fontAlignY=72&animation=fadeIn" alt="Footer" />
+
+**🇱🇰 Proudly Sri Lankan · Building my future in Japan 🇯🇵**
 
 </div>
