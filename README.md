@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,5,12,20&height=230&section=header&text=Thushan%20Rathnayaka&fontSize=52&fontAlignY=38&desc=Sri%20Lanka%20%F0%9F%87%B1%F0%9F%87%B0%20%E2%9E%9C%20Japan%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20Java%20Backend%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=17&animation=fadeIn" alt="Thushan Rathnayaka banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,5,12,20&height=230&section=header&text=Thushan%20Rathnayaka&fontSize=52&fontAlignY=38&desc=Sri%20Lanka%20to%20Japan%20%7C%20Java%20Backend%20Developer&descAlignY=58&descSize=17&animation=fadeIn" alt="Thushan Rathnayaka banner" />
 
 <a href="https://github.com/tt25304025-dev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=Java+Backend+Developer+%E2%98%95;Spring+Boot+%2B+React+Full-Stack+Builder;Building+TRON+AI+in+Japan+%F0%9F%A4%96;JLPT+N2+%7C+Tokyo+Technical+College;Learning+%E2%80%A2+Building+%E2%80%A2+Improving+%E2%80%A2+Every+Day" alt="Typing animation" />
@@ -126,20 +126,12 @@ Simple object-oriented programming notes, one concept at a time — my learning 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=tt25304025-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=tt25304025-dev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tt25304025-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=tt25304025-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=tt25304025-dev&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=tt25304025-dev&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="GitHub trophies" />
 
 </div>
 
